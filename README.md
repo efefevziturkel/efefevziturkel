@@ -26,30 +26,6 @@
 
 ---
 
-## 🧭 About me
-
-- 🎓 3rd-year Computer Engineering student at Nişantaşı University, Istanbul
-- 🎨 Designing websites in **Figma** and building them with **HTML** and **Next.js**, and working with **Kubernetes**
-- 📊 Currently building my data analysis path: SQL (PostgreSQL), Python, Excel, Power BI
-- 🏅 Coderspace **Data Science & AI** certificate
-- 🌱 Learning: advanced SQL, data modeling, Python for analysis, FastAPI
-- 🌍 Languages: Turkish (native), English
-- 📬 Open to internship opportunities in data analysis / data science and web development
-
----
-
-## 🛠️ Tech stack
-
-| Area | Tools |
-|---|---|
-| Web & Design | HTML, Next.js, Figma |
-| Data & BI | SQL, Excel (advanced), Power BI, DBeaver |
-| Databases | PostgreSQL, MySQL |
-| DevOps | Kubernetes, Docker |
-| Programming | Python, C++, C#, HTML |
-| Backend (learning) | FastAPI, SQLAlchemy, Redis |
-| Tools | Git, GitHub, VS Code |
-
 
 
 
