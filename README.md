@@ -1,7 +1,4 @@
 <p align="center">
-  <a href="README.md">🇬🇧 English</a> ·
-  <a href="README.tr.md">🇹🇷 Türkçe</a> ·
-  <a href="README.es.md">🇪🇸 Español</a>
 </p>
 
 <h1 align="center">Hi, I'm Efe 👋</h1>
